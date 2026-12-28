@@ -57,6 +57,7 @@ Notebooks that I worked on and annotated for the asynchronous tasks. Each notebo
 - 2_04_Transforms_and_Concatenation_Completed.ipynb
 - 2_05_Exploratory_Data_Analysis_Completed.ipynb
 - 6_02_DNN_101_Completed.ipynb
+- 8_01_Transformer_Backbone_and_Finetuning_Completed.ipynb
 
 ### 02_Seminar_Tasks
 Notebooks that I worked on and annotated during the seminar classes. Each notebook includes notes on what I did myself and what I learnt.
